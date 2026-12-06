@@ -136,7 +136,7 @@ func TestMP3BenchmarkDecodeFile(t *testing.T) {
 		t.Fatalf("write temp: %v", writeErr)
 	}
 
-	bc := mp3BenchConfig{BenchFormat: agar.BenchFormat{Name: bf.Name, SampleRate: 44100, Channels: 2}}
+	bc := mp3BenchConfig{Name: bf.Name, SampleRate: 44100, Channels: 2}
 	results = append(results, benchMP3DecodeFFmpeg(t, bc, mp3Path))
 
 	// lame decode.
