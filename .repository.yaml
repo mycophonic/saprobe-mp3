@@ -1,0 +1,12 @@
+description: "Pure Go MP3 streaming decoder (MPEG 1, 2 and 2.5 Layer III) with LAME gapless playback support; no encoder."
+topics:
+  - audio
+  - codec
+  - decoder
+  - gapless
+  - go
+  - golang
+  - mp3
+  - mpeg
+  - pure-go
+  - streaming
